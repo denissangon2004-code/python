@@ -1,0 +1,2 @@
+gastoHoxe = 100
+print(gastoHoxe)
